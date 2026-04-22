@@ -74,7 +74,7 @@ def decrypt(shift1, shift2):
             result.append(decrypt_char(tag, enc_char, shift1, shift2))
             i += 2
         else:
-            result.append(ch)   # non-letter character
+            result.append(ch)   
             i += 1
 
     with open("decrypted_text.txt", "w") as f:
@@ -98,8 +98,6 @@ def verify():
                 print(f"  First mismatch at position {i}: original='{a}' decrypted='{b}'")
                 break
 
-
-# ── Main ─────────────────────────────────────────────────────
 if __name__ == "__main__":
     shift1 = int(input("Enter shift1: "))
     shift2 = int(input("Enter shift2: "))
